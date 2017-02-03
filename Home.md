@@ -1,10 +1,10 @@
 Welcome to the ShopperMobileiOS wiki!
 
 # Firebase
+Для подключения требуется файл google-services.json
 
+## [Notifications](https://firebase.google.com/docs/notifications/)
 Используется для взаимодействия мобильного приложения и РММ
-
-## Notifications
 
 ## [Remote config](https://firebase.google.com/docs/remote-config/)
 Используется для удаленного управления значениями настроек.
