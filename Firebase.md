@@ -1,5 +1,3 @@
-Welcome to the ShopperMobileiOS wiki!
-
 # Firebase
 Для подключения требуется файл google-services.json
 ```json
